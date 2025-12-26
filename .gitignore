@@ -1,0 +1,13 @@
+# .gitignore - tells Git what NOT to track
+.venv/
+.env
+__pycache__/
+*.pyc
+.DS_Store
+
+# Excel temp/lock files
+~$*.xlsx
+~$*.xls
+
+# Optional: ignore generated output folder (recommended)
+sales-analysis/output/
